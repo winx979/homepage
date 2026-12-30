@@ -1,0 +1,11 @@
+- greeting:
+    text_size: xl
+    text: Zu 导航
+- datetime:
+    text_size: l
+    format:
+      timeStyle: short
+      hourCycle: h23
+- search:
+    provider: google
+    target: _blank
