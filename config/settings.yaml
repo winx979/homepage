@@ -1,0 +1,14 @@
+title: Zu 导航
+language: zh-CN
+theme: dark
+color: slate
+headerStyle: clean
+statusStyle: basic
+hideVersion: true
+layout:
+  我的服务:
+    style: row
+    columns: 4
+  常用:
+    style: row
+    columns: 4
